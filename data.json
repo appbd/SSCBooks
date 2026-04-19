@@ -1,0 +1,2542 @@
+{
+  "subjects": [
+    {
+      "subject_id": "accounting",
+      "subject_name_bn": "হিসাববিজ্ঞান",
+      "subject_name_en": "Accounting",
+      "chapters_board_book": [
+        {
+          "chapter_id": "accounting_tb_01",
+          "chapter_title": "বোর্ড বই: হিসাববিজ্ঞান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "accounting_ch_01",
+          "chapter_title": "১ম অধ্যায়: হিসাববিজ্ঞান পরিচিতি (Introduction to Accounting)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_01.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_02",
+          "chapter_title": "২য় অধ্যায়: লেনদেন (Transaction)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_02.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_03",
+          "chapter_title": "৩য় অধ্যায়: দুতরফা দাখিলা পদ্ধতি (Double Entry System)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_03.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: মূলধন ও মুনাফা জাতীয় লেনদেন (Capital and Revenue Transactions)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_04.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_05",
+          "chapter_title": "৫ম অধ্যায়: হিসাব (Accounts)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_05.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: জাবেদা (Journal)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_06.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_07",
+          "chapter_title": "৭ম অধ্যায়: খতিয়ান (Ledger)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_07.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_08",
+          "chapter_title": "৮ম অধ্যায়: নগদান বই (Cash Book)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_08.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_09",
+          "chapter_title": "৯ম অধ্যায়: রেওয়ামিল (Trial Balance)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_09.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_10",
+          "chapter_title": "১০ম অধ্যায়: আর্থিক বিবরণী (Financial Statement)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_10.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_11",
+          "chapter_title": "১১শ অধ্যায়: পণ্যের ক্রয়মূল্য, উৎপাদন ব্যয় ও বিক্রয়মূল্য (Purchase Price of Goods, Cost of Production and Selling Price)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_11.pdf"
+        },
+        {
+          "chapter_id": "accounting_ch_12",
+          "chapter_title": "১২শ অধ্যায়: পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব (Accounting for Family and Self-employment Enterprise)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_ch_12.pdf"
+        },
+        {
+          "chapter_id": "accounting_mt_01",
+          "chapter_title": "মডেল টেস্ট: হিসাববিজ্ঞান (Accounting)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/accounting/accounting_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "agriculture",
+      "subject_name_bn": "কৃষিশিক্ষা",
+      "subject_name_en": "Agriculture",
+      "chapters_board_book": [
+        {
+          "chapter_id": "agriculture_tb_01",
+          "chapter_title": "বোর্ড বই: কৃষিশিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "agriculture_ch_01",
+          "chapter_title": "১ম অধ্যায়: কৃষি প্রযুক্তি (Agricultural Technology)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_01.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_02",
+          "chapter_title": "২য় অধ্যায়: কৃষি উপকরণ (Agricultural Inputs)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_02.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_03",
+          "chapter_title": "৩য় অধ্যায়: কৃষি ও জলবায়ু (Agriculture and Climate)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_03.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: কৃষিজ উৎপাদন (Agricultural Production)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_04.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_05",
+          "chapter_title": "৫ম অধ্যায়: বনায়ন (Afforestation)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_05.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: কৃষি সমবায় (Agricultural Co-operatives)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_06.pdf"
+        },
+        {
+          "chapter_id": "agriculture_ch_07",
+          "chapter_title": "৭ম অধ্যায়: পারিবারিক খামার (Household Farming)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_ch_07.pdf"
+        },
+        {
+          "chapter_id": "agriculture_prac_01",
+          "chapter_title": "ব্যবহারিক অংশ: মৌখিক অভীক্ষা, পরীক্ষণ প্রশ্ন ও উত্তর (Agriculture Practical)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_prac_01.pdf"
+        },
+        {
+          "chapter_id": "agriculture_mt_01",
+          "chapter_title": "মডেল টেস্ট: এসএসসি কৃষিশিক্ষা (SSC Agriculture)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/agriculture/agriculture_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "ban1st",
+      "subject_name_bn": "বাংলা ১ম পত্র",
+      "subject_name_en": "Bangla 1st Paper",
+      "chapters_board_book": [
+        {
+          "chapter_id": "ban1st_bb_01",
+          "chapter_title": "বোর্ড বই: বাংলা সাহিত্য",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_tb_sahitya.pdf"
+        },
+        {
+          "chapter_id": "ban1st_bb_02",
+          "chapter_title": "বোর্ড বই: বাংলা সহপাঠ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_tb_sahopath.pdf"
+        }
+      ],
+      "chapters_prose": [
+        {
+          "chapter_id": "ban1st_prose_01",
+          "chapter_title": "গদ্য-১: প্রত্যুপকার - ঈশ্বরচন্দ্র বিদ্যাসাগর",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_01.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_02",
+          "chapter_title": "গদ্য-২: ফুলের বিবাহ - বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_02.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_03",
+          "chapter_title": "গদ্য-৩: সূভা - রবিন্দ্রনাথ ঠাকুর",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_03.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_04",
+          "chapter_title": "গদ্য-৪: লাইব্রেরি - রবীন্দ্রনাথ ঠাকুর",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_05",
+          "chapter_title": "গদ্য-৫: বই পড়া - প্রমথ চৌধুরী",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_05.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_06",
+          "chapter_title": "গদ্য-৬: অভাগীর স্বর্গ - শরৎচন্দ্র চট্টোপাধ্যায়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_06.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_07",
+          "chapter_title": "গদ্য-৭: নিরীহ বাঙালি - রোকেয়া সাখাওয়াত হোসেন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_07.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_08",
+          "chapter_title": "গদ্য-৮: পল্লিসাহিত্য - মুহাম্মদ শহীদুল্লাহ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_08.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_09",
+          "chapter_title": "গদ্য-৯: উদ্যম ও পরিশ্রম - মোহাম্মদ লুৎফর রহমান",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_10",
+          "chapter_title": "গদ্য-১০: জীবনে শিল্পের স্থান - এস ওয়াজেদ আলি",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_11",
+          "chapter_title": "গদ্য-১১: আম-আঁটির ভেঁপু - বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_11.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_12",
+          "chapter_title": "গদ্য-১২: মানুষ মুহম্মদ (স.)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_12.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_13",
+          "chapter_title": "গদ্য-১৩: নিমগাছ - বনফুল",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_13.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_14",
+          "chapter_title": "গদ্য-১৪: উপেক্ষিত শক্তির উদ্বোধন - কাজী নজরুল ইসলাম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_14.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_15",
+          "chapter_title": "গদ্য-১৫: শিক্ষা ও মনুষ্যত্ব - মোতাহের হোসেন চৌধুরী",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_15.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_16",
+          "chapter_title": "গদ্য-১৬: প্রবাস বন্ধু - সৈয়দ মুজতবা আলী",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_16.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_17",
+          "chapter_title": "গদ্য-১৭: মমতাদি -মানিক বন্দ্যোপাধ্যায়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_17.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_18",
+          "chapter_title": "গদ্য-১৮: রহমানের মা - রণেশ দাশগুপ্ত",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_19",
+          "chapter_title": "গদ্য-১৯: বনমানুষ - আবু ইসহাক",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_20",
+          "chapter_title": "গদ্য-২০: একাত্তরের দিনগুলি - জাহানারা ইমাম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_20.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_21",
+          "chapter_title": "গদ্য-২১: স্বাধীনতা আমার স্বাধীনতা - মমতাজউদদীন আহমদ",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_22",
+          "chapter_title": "গদ্য-২২: একুশের গল্প - জহির রায়হান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_22.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_23",
+          "chapter_title": "গদ্য-২৩: আমাদের সংস্কৃতি - আনিসুজ্জামান",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_24",
+          "chapter_title": "গদ্য-২৪: সাহিত্যের রূপ ও রীতি - হায়াৎ মামুদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_24.pdf"
+        },
+        {
+          "chapter_id": "ban1st_prose_25",
+          "chapter_title": "গদ্য-২৫: বাঙলা শব্দ - হুমায়ুন আজাদ",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_prose_26",
+          "chapter_title": "গদ্য-২৬: আমাদের নতুন গৌরবগাথা - সংকলিত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_prose_26.pdf"
+        }
+      ],
+      "chapters_poem": [
+        {
+          "chapter_id": "ban1st_poem_01",
+          "chapter_title": "পদ্য-১: বন্দনা - শাহ মুহম্মদ সগীর",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_01.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_02",
+          "chapter_title": "পদ্য-২: হামদ - আলাওল",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_03",
+          "chapter_title": "পদ্য-৩: বঙ্গবাণী - আবদুল হাকিম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_03.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_04",
+          "chapter_title": "পদ্য-৪: কপোতাক্ষ নদ - মাইকেল মধুসূদন দত্ত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_04.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_05",
+          "chapter_title": "পদ্য-৫: জীবন-সঙ্গীত - হেমচন্দ্র বন্দ্যোপাধ্যায়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_05.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_06",
+          "chapter_title": "পদ্য-৬: প্রাণ - রবীন্দ্রনাথ ঠাকুর",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_06.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_07",
+          "chapter_title": "পদ্য-৭: জুতা-আবিষ্কার",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_07.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_08",
+          "chapter_title": "পদ্য-৮: অন্ধবধূ - যতীন্দ্রমোহন বাগচী",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_08.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_09",
+          "chapter_title": "পদ্য-৯: ঝর্ণার গান - সত্যেন্দ্রনাথ দত্ত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_09.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_10",
+          "chapter_title": "পদ্য-১০: ছায়াবাজি - সুকুমার রায়",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_11",
+          "chapter_title": "পদ্য-১১: জীবন বিনিময় - গোলাম মোস্তফা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_11.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_12",
+          "chapter_title": "পদ্য-১২: মানুষ - কাজী নজরুল ইসলাম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_12.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_13",
+          "chapter_title": "পদ্য-১৩: উমর ফারুক - কাজী নজরুল ইসলাম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_13.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_14",
+          "chapter_title": "পদ্য-১৪: সেইদিন এই মাঠ - জীবনানন্দ দাশ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_14.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_15",
+          "chapter_title": "পদ্য-১৫: যাব আমি তোমার দেশে - জসীমউদ্দীন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_15.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_16",
+          "chapter_title": "পদ্য-১৬: একটি কাফি - বিষ্ণু দে",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_17",
+          "chapter_title": "পদ্য-১৭: আমার দেশ - সুফিয়া কামাল",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_17.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_18",
+          "chapter_title": "পদ্য-১৮: আশা - সিকান্দার আবু জাফর",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_18.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_19",
+          "chapter_title": "পদ্য-১৯: বৃষ্টি - ফররুখ আহমদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_19.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_20",
+          "chapter_title": "পদ্য-২০: আমি কোনো আগন্তুক নই - আহসান হাবীব",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_20.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_21",
+          "chapter_title": "পদ্য-২১: মে-দিনের কবিতা - সুভাষ মুখোপাধ্যায়",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_22",
+          "chapter_title": "পদ্য-২২: পোস্টার - আবুল হোসেন",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_23",
+          "chapter_title": "পদ্য-২৩: রানার - সুকান্ত ভট্টাচার্য",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_23.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_24",
+          "chapter_title": "পদ্য-২৪: তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা - শামসুর রহমান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_24.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_25",
+          "chapter_title": "পদ্য-২৫: অবাক সূর্যোদয় - হাসান হাফিজুর রহমান",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_26",
+          "chapter_title": "পদ্য-২৬: বোশেখ - আল মাহমুদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_poem_26.pdf"
+        },
+        {
+          "chapter_id": "ban1st_poem_27",
+          "chapter_title": "পদ্য-২৭: চুনিয়া আমার আর্কেডিয়া - রফিক আজাদ",
+          "pdf_url": ""
+        },
+        {
+          "chapter_id": "ban1st_poem_28",
+          "chapter_title": "পদ্য-২৮: মিছিল - রুদ্র মুহম্মদ শহিদুল্লাহ",
+          "pdf_url": ""
+        }
+      ],
+      "chapters_drama": [
+        {
+          "chapter_id": "ban1st_drama_01",
+          "chapter_title": "নাটক: বহিপীর - সৈয়দ ওয়ালীউল্লাহ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_drama_01.pdf"
+        },
+        {
+          "chapter_id": "ban1st_drama_02",
+          "chapter_title": "উপন্যাস: ১৯৭১ - হুমায়ূন আহমেদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_drama_02.pdf"
+        },
+        {
+          "chapter_id": "ban1st_drama_03",
+          "chapter_title": "বহিপীর (বহুনির্বাচনি)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_drama_03.pdf"
+        },
+        {
+          "chapter_id": "ban1st_drama_04",
+          "chapter_title": "বহিপীর (সৃজনশীল)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_drama_04.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "ban1st_mt_01",
+          "chapter_title": "মডেল টেস্ট",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban1st/ban1st_mt.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "ban2nd",
+      "subject_name_bn": "বাংলা ২য় পত্র",
+      "subject_name_en": "Bangla 2nd Paper",
+      "chapters_board_book": [
+        {
+          "chapter_id": "ban2nd_tb_01",
+          "chapter_title": "বোর্ড বই: বাংলা ব্যাকরণ ও নির্মিতি",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_tb.pdf"
+        }
+      ],
+      "chapters_guide": [
+        {
+          "chapter_id": "ban2nd_guide_01",
+          "chapter_title": "প্রশ্ন-০১: অনুচ্ছেদ রচনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_01.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_02",
+          "chapter_title": "প্রশ্ন-০২: চিঠিপত্র লিখন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_02.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_03",
+          "chapter_title": "প্রশ্ন-০২: সংবাদ প্রতিবেদন প্রণয়ন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_03.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_04",
+          "chapter_title": "প্রশ্ন-০৩: সারাংশ ও সারমর্ম",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_04.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_05",
+          "chapter_title": "প্রশ্ন-০৫: বাংলায় অনুবাদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_05.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_06",
+          "chapter_title": "প্রশ্ন-০৫: ভাব-সম্প্রসারণ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_06.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_07",
+          "chapter_title": "প্রশ্ন-০৬: প্রবন্ধ রচনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_07.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_08",
+          "chapter_title": "বহুনির্বাচনী প্রশ্ন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_08.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_guide_09",
+          "chapter_title": "স্পেশাল মডেল টেস্ট ও উত্তরমালা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_guide_09.pdf"
+        }
+      ],
+      "chapters_note": [
+        {
+          "chapter_id": "ban2nd_note_01",
+          "chapter_title": "অধ্যায়-০১: ভাষা ও বাংলা ব্যাকরণ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_01.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_02",
+          "chapter_title": "অধ্যায়-০২: ধ্বনিতত্ত্ব",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_02.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_03",
+          "chapter_title": "অধ্যায়-০৩: শব্দতত্ত্ব বা রূপত্ত্ব (১ম পার্ট)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_03.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_04",
+          "chapter_title": "অধ্যায়-০৩: শব্দতত্ত্ব বা রূপত্ত্ব (২য় পার্ট)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_04.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_05",
+          "chapter_title": "অধ্যায়-০৪: বাক্যতত্ত্ব",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_05.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_06",
+          "chapter_title": "অধ্যায়-০৫: বাগর্থ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_06.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_07",
+          "chapter_title": "অধ্যায়-০৬: অনুবাদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_07.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_08",
+          "chapter_title": "অধ্যায়-০৭: অনুচ্ছেদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_08.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_09",
+          "chapter_title": "অধ্যায়-০৮: সারাংশ ও সারমর্ম লিখন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_09.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_10",
+          "chapter_title": "অধ্যায়-০৯: ভাব-সম্প্রসারণ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_10.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_11",
+          "chapter_title": "অধ্যায়-১০: চিঠিপত্র",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_11.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_12",
+          "chapter_title": "অধ্যায়-১১: প্রতিবেদন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_12.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_13",
+          "chapter_title": "অধ্যায়-১২: প্রায়োগিক ও কল্পনানির্ভর লেখা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_13.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_14",
+          "chapter_title": "অধ্যায়-১৩: প্রবন্ধ রচনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_14.pdf"
+        },
+        {
+          "chapter_id": "ban2nd_note_15",
+          "chapter_title": "মডেল টেস্ট",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ban2nd/ban2nd_note_15.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "bgs",
+      "subject_name_bn": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject_name_en": "Bangladesh and Global Studies",
+      "chapters_board_book": [
+        {
+          "chapter_id": "bgs_tb_01",
+          "chapter_title": "বোর্ড বই: বাংলাদেশ ও বিশ্বপরিচয়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "bgs_ch_01",
+          "chapter_title": "১ম অধ্যায়: পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭-১৯৭০)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_01.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_02",
+          "chapter_title": "২য় অধ্যায়: বাংলাদেশের স্বাধীনতা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_02.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_03",
+          "chapter_title": "৩য় অধ্যায়: সৌরজগৎ ও ভূমন্ডল",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_03.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: বাংলাদেশের ভূপ্রকৃতি ও জলবায়ু",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_04.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_05",
+          "chapter_title": "৫ম অধ্যায়: বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_05.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: রাষ্ট্র, নাগরিকতা ও আইন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_06.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_07",
+          "chapter_title": "৭ম অধ্যায়: বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_07.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_08",
+          "chapter_title": "৮ম অধ্যায়: বাংলাদেশের গণতন্ত্র ও নির্বাচন ব্যবস্থা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_08.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_09",
+          "chapter_title": "৯ম অধ্যায়: জাতিসংঘ ও বাংলাদেশ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_09.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_10",
+          "chapter_title": "১০ম অধ্যায়: জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_10.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_11",
+          "chapter_title": "১১শ অধ্যায়: অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_11.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_12",
+          "chapter_title": "১২শ অধ্যায়: বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_12.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_13.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_14",
+          "chapter_title": "১৪শ অধ্যায়: বাংলাদেশের সামাজিক পরিবর্তন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_14.pdf"
+        },
+        {
+          "chapter_id": "bgs_ch_15",
+          "chapter_title": "১৫শ অধ্যায়: বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_ch_15.pdf"
+        },
+        {
+          "chapter_id": "bgs_mt_01",
+          "chapter_title": "মডেল টেস্ট: বাংলাদেশ ও বিশ্বপরিচয়",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/bgs/bgs_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "biology",
+      "subject_name_bn": "জীববিজ্ঞান",
+      "subject_name_en": "Biology",
+      "chapters_board_book": [
+        {
+          "chapter_id": "biology_tb_01",
+          "chapter_title": "বোর্ড বই: জীববিজ্ঞান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "biology_ch_01",
+          "chapter_title": "১ম অধ্যায়: জীবন পাঠ (Lessons on Life)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_01.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_02",
+          "chapter_title": "২য় অধ্যায়: জীবকোষ ও টিস্যু (Cells and Tissues of Organisms)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_02.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_03",
+          "chapter_title": "৩য় অধ্যায়: কোষ বিভাজন (Cell Division)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_03.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: জীবনীশক্তি (Bioenergetics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_04.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_05",
+          "chapter_title": "৫ম অধ্যায়: খাদ্য, পুষ্টি এবং পরিপাক (Food, Nutrition and Digestion)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_05.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: জীবে পরিবহণ (Transport in Organisms)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_06.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_07",
+          "chapter_title": "৭ম অধ্যায়: গ্যাসীয় বিনিময় (Exchange of Gases)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_07.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_08",
+          "chapter_title": "৮ম অধ্যায়: রেচন প্রক্রিয়া (Excretory System)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_08.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_09",
+          "chapter_title": "৯ম অধ্যায়: দৃঢ়তা প্রদান ও চলন (Firmness and Locomotion)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_09.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_10",
+          "chapter_title": "১০ম অধ্যায়: সমন্বয় (Co-ordination)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_10.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_11",
+          "chapter_title": "১১শ অধ্যায়: জীবের প্রজনন (Reproduction in Organism)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_11.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_12",
+          "chapter_title": "১২শ অধ্যায়: জীবের বংশগতি ও জৈব অভিব্যক্তি (Heredity in Organisms and Biological Evolution)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_12.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: জীবের পরিবেশ (Environment of life)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_13.pdf"
+        },
+        {
+          "chapter_id": "biology_ch_14",
+          "chapter_title": "১৪শ অধ্যায়: জীবপ্রযুক্তি (Biotechnology)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_ch_14.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "biology_prac_01",
+          "chapter_title": "ব্যবহারিক অংশ: পরীক্ষণ, ফলাফল উপস্থাপন, মৌখিত অভিক্ষার প্রশ্ন ও উত্তর (Biology Practical)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_prac_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "biology_mt_01",
+          "chapter_title": "মডেল টেস্ট: জীববিজ্ঞান (Biology)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/biology/biology_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "buddhist",
+      "subject_name_bn": "বৌদ্ধধর্ম ও নৈতিক শিক্ষা",
+      "subject_name_en": "Buddhist Religion",
+      "chapters_board_book": [
+        {
+          "chapter_id": "buddhist_tb_01",
+          "chapter_title": "বোর্ড বই: বৌদ্ধধর্ম ও নৈতিক শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "buddhist_ch_01",
+          "chapter_title": "অধ্যায়-০১ গৌতম বুদ্ধের জীবন ও শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_01.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_02",
+          "chapter_title": "অধ্যায়-০২ বুদ্ধ ও বোধিসত্ত্ব",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_02.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_03",
+          "chapter_title": "অধ্যায়-০৩ ত্রিপিটক",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_03.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_04",
+          "chapter_title": "অধ্যায়-০৪ সূত্র ও নীতিগাথা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_04.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_05",
+          "chapter_title": "অধ্যায়-০৫ বৌদ্ধ কর্মবাদ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_05.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_06",
+          "chapter_title": "অধ্যায়-০৬ অট্ঠকথা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_06.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_07",
+          "chapter_title": "অধ্যায়-০৭ নির্বাণ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_07.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_08",
+          "chapter_title": "অধ্যায়-০৮ সঙ্গীতি",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_08.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_09",
+          "chapter_title": "অধ্যায়-০৯ জাতক",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_09.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_10",
+          "chapter_title": "অধ্যায়-১০ চরিতমালা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_10.pdf"
+        },
+        {
+          "chapter_id": "buddhist_ch_11",
+          "chapter_title": "অধ্যায়-১১ বৌদ্ধ ভিক্ষু ও গৃহীদের নিত্যকর্ম ও অনুশাসন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_ch_11.pdf"
+        }
+      ],
+      "chapters_class_work": [
+        {
+          "chapter_id": "buddhist_cw_01",
+          "chapter_title": "শ্রেণির কাজ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_cw_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "buddhist_mt_01",
+          "chapter_title": "মডেল টেস্ট",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/buddhist/buddhist_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "business_ent",
+      "subject_name_bn": "ব্যবসায় উদ্যোগ",
+      "subject_name_en": "Business Entrepreneurship",
+      "chapters_board_book": [
+        {
+          "chapter_id": "business_ent_tb_01",
+          "chapter_title": "বোর্ড বই: ব্যবসায় উদ্যোগ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "business_ent_ch_01",
+          "chapter_title": "১ম অধ্যায়: ব্যবসায় পরিচিতি (Introduction to Business)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_01.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_02",
+          "chapter_title": "২য় অধ্যায়: ব্যবসায় উদ্যোগ ও উদ্যোক্তা (Business Entrepreneurship and Entrepreneur)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_02.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_03",
+          "chapter_title": "৩য় অধ্যায়: আত্মকর্মসংস্থান (Self-employment)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_03.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: মালিকানার ভিত্তিতে ব্যবসায় (Business Based on Ownership)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_04.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_05",
+          "chapter_title": "৫ম অধ্যায়: ব্যবসায়ায়ের আইনগত দিক (Legal Aspects of Business)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_05.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: ব্যবসায় পরিকল্পনা (Business Plan)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_06.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_07",
+          "chapter_title": "৭ম অধ্যায়: বাংলাদেশের শিল্প (Industries of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_07.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_08",
+          "chapter_title": "৮ম অধ্যায়: ব্যবসায় প্রতিষ্ঠানের ব্যবস্থাপনা (Management of Business Organization)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_08.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_09",
+          "chapter_title": "৯ম অধ্যায়: বিপণন (Marketing)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_09.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_10",
+          "chapter_title": "১০ম অধ্যায়: ব্যবসায় উদ্যোগ উন্নয়নে সহায়ক সেবা (Assistance for Entrepreneurship Development)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_10.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_11",
+          "chapter_title": "১১শ অধ্যায়: ব্যবসায় নৈতিকতা ও সামাজিক দায়িত্ব (Ethics and Social Responsibilities in Business)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_11.pdf"
+        },
+        {
+          "chapter_id": "business_ent_ch_12",
+          "chapter_title": "১২শ অধ্যায়: সফল উদ্যোক্তাদের জীবনী থেকে শিক্ষণীয় (Lessons to learn from the Lives of Successful Entrepreneurs)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_ch_12.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "business_ent_mt_01",
+          "chapter_title": "মডেল টেস্ট: ব্যবসায় উদ্যোগ (Entrepreneurship)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/business_ent/business_ent_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "chemistry",
+      "subject_name_bn": "রসায়ন",
+      "subject_name_en": "Chemistry",
+      "chapters_board_book": [
+        {
+          "chapter_id": "chemistry_tb_01",
+          "chapter_title": "বোর্ড বই: রসায়ন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "chemistry_ch_01",
+          "chapter_title": "প্রথম অধ্যায়: রসায়নের ধারণা (Concepts of Chemistry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_01.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_02",
+          "chapter_title": "দ্বিতীয় অধ্যায়: পদার্থের অবস্থা (States of Matter)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_02.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_03",
+          "chapter_title": "তৃতীয় অধ্যায়: পদার্থের গঠন (Structure of Matter)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_03.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_04",
+          "chapter_title": "চতুর্থ অধ্যায়: পর্যায় সারণি (Periodic Table)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_04.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_05",
+          "chapter_title": "পঞ্চম অধ্যায়: রাসায়নিক বন্ধন (Chemical Bond)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_05.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_06",
+          "chapter_title": "ষষ্ঠ অধ্যায়: মোলের ধারণা ও রাসায়নিক গণনা (Concept of Mole and Chemical Counting)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_06.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_07",
+          "chapter_title": "সপ্তম অধ্যায়: রাসায়নিক বিক্রিয়া (Chemical Reactions)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_07.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_08",
+          "chapter_title": "অষ্টম অধ্যায়: রসায়ন ও শক্তি (Chemistry and Energy)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_08.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_09",
+          "chapter_title": "নবম অধ্যায়: এসিড-ক্ষারক সমতা (Acid-Base Balance)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_09.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_10",
+          "chapter_title": "দশম অধ্যায়: খনিজ সম্পদ: ধাতু-অধাতু (Mineral Resources: Metal-Nonmetal)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_10.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_11",
+          "chapter_title": "একাদশ অধ্যায়: খনিজ সম্পদ: জীবাশ্ম (Mineral Resources: Fossils)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_11.pdf"
+        },
+        {
+          "chapter_id": "chemistry_ch_12",
+          "chapter_title": "দ্বাদশ অধ্যায়: আমাদের জীবনে রসায়ন (Chemistry in Our Lives)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_ch_12.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "chemistry_prac_01",
+          "chapter_title": "মাধ্যমিক রসায়ন: ব্যবহারিক",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_prac_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "chemistry_mt_01",
+          "chapter_title": "মাধ্যমিক রসায়ন: মডেল টেস্ট",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/chemistry/chemistry_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "civics",
+      "subject_name_bn": "পৌরনীতি ও নাগরিকতা",
+      "subject_name_en": "Civics and Citizenship",
+      "chapters_board_book": [
+        {
+          "chapter_id": "civics_tb_01",
+          "chapter_title": "বোর্ড বই: পৌরনীতি ও নাগরিকতা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "civics_ch_01",
+          "chapter_title": "১ম অধ্যায়: পৌরনীতি ও নাগরিকতা (Civics and Citizenship)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_01.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_02",
+          "chapter_title": "২য় অধ্যায়: নাগরিক ও নাগরিকতা (Citizen and Citizenship)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_02.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_03",
+          "chapter_title": "৩য় অধ্যায়: আইন, স্বাধীনতা ও সাম্য (Law, Liberty and Equality)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_03.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: রাষ্ট্র ও সরকারব্যবস্থা (State and System of Government)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_04.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_05",
+          "chapter_title": "৫ম অধ্যায়: সংবিধান (Constitution)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_05.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: বাংলাদেশের সরকারব্যবস্থা (Government System In Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_06.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_07",
+          "chapter_title": "৭ম অধ্যায়: গণতন্ত্রে রাজনৈতিক দল ও নির্বাচনব্যবস্থা (Political Parties and Election System in Democracy)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_07.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_08",
+          "chapter_title": "৮ম অধ্যায়: বাংলাদেশের স্থানীয় সরকারব্যবস্থা (Local Government System in Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_08.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_09",
+          "chapter_title": "৯ম অধ্যায়: নাগরিক সমস্যা ও আমাদের করণীয় (Problems of Citizens and Our Responsibilities)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_09.pdf"
+        },
+        {
+          "chapter_id": "civics_ch_10",
+          "chapter_title": "১০ম অধ্যায়: বাংলাদেশ ও আন্তর্জাতিক সংগঠন (Bangladesh and International Organizations)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_ch_10.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "civics_mt_01",
+          "chapter_title": "মডেল টেস্ট: পৌরনীতি ও নাগরিকতা (Civics and Citizenship)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/civics/civics_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "economics",
+      "subject_name_bn": "অর্থনীতি",
+      "subject_name_en": "Economics",
+      "chapters_board_book": [
+        {
+          "chapter_id": "economics_tb_01",
+          "chapter_title": "বোর্ড বই: অর্থনীতি",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "economics_ch_01",
+          "chapter_title": "১ম অধ্যায়: অর্থনীতি পরিচয় (Introduction to Economics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_01.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_02",
+          "chapter_title": "২য় অধ্যায়: অর্থনীতির গুরুত্বপূর্ণ ধারণাসমূহ (The Important Ideas of Economics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_02.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_03",
+          "chapter_title": "৩য় অধ্যায়: উপযোগ, চাহিদা, যোগান ও ভারসাম্য (Utility, Demand, Supply, and Equilibrium)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_03.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: উৎপাদন ও সংগঠন (Production and Organization)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_04.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_05",
+          "chapter_title": "৫ম অধ্যায়: বাজার (Market)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_05.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: জাতীয় আয় ও এর পরিমাপ (National Income and Its Measurement)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_06.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_07",
+          "chapter_title": "৭ম অধ্যায়: অর্থ ও ব্যাংকব্যবস্থা (Money and Banking System)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_07.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_08",
+          "chapter_title": "৮ম অধ্যায়: বাংলাদেশের অর্থনীতি (The Economy of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_08.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_09",
+          "chapter_title": "৯ম অধ্যায়: বাংলাদেশের গুরুত্বপূর্ণ অর্থনৈতিক প্রসঙ্গ (Important Economic Issues in Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_09.pdf"
+        },
+        {
+          "chapter_id": "economics_ch_10",
+          "chapter_title": "১০ম অধ্যায়: বাংলাদেশ সরকারের অর্থব্যবস্থা (The Public Finance of Bangladesh Government)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_ch_10.pdf"
+        }
+      ],
+      "chapters_class_work": [
+        {
+          "chapter_id": "economics_cw_01",
+          "chapter_title": "শ্রেণির কাজ: অর্থনীতি (Economics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_cw_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "economics_mt_01",
+          "chapter_title": "মডেল টেস্ট: অর্থনীতি (Economics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/economics/economics_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "eng1st",
+      "subject_name_bn": "ইংরেজি ১ম পত্র",
+      "subject_name_en": "English 1st Paper",
+      "chapters_board_book": [
+        {
+          "chapter_id": "eng1st_tb_01",
+          "chapter_title": "Board Book: English For Today",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_tb.pdf"
+        }
+      ],
+      "chapters_guide": [
+        {
+          "chapter_id": "eng1st_guide_01",
+          "chapter_title": "Model Questions (Part-01)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_01.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_02",
+          "chapter_title": "Model Questions (Part-02)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_02.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_03",
+          "chapter_title": "Model Questions (Part-03)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_03.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_04",
+          "chapter_title": "Ques-04&05 Special Unseen Passages",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_04.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_05",
+          "chapter_title": "Ques-06 Matching Sentences",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_05.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_06",
+          "chapter_title": "Ques-07 Re-arranging Sentences",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_06.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_07",
+          "chapter_title": "Ques-08 Appreciate of Poem",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_07.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_08",
+          "chapter_title": "Ques-09 Appreciation of Story",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_08.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_09",
+          "chapter_title": "Ques-10 Completing Stories",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_09.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_10",
+          "chapter_title": "Ques-11 Writing Dialogue",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_10.pdf"
+        },
+        {
+          "chapter_id": "eng1st_guide_11",
+          "chapter_title": "Special Model Tests and Answers",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_guide_11.pdf"
+        }
+      ],
+      "chapters_eft": [
+        {
+          "chapter_id": "eng1st_eft_01",
+          "chapter_title": "Unit-01: Sense of Self",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_01.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_02",
+          "chapter_title": "Unit-02: Climate Change",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_02.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_03",
+          "chapter_title": "Unit-03: Pastimes",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_03.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_04",
+          "chapter_title": "Unit-04: Events and Festivals",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_04.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_05",
+          "chapter_title": "Unit-05: Problems Around Us",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_05.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_06",
+          "chapter_title": "Unit-06: Our Neighbours",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_06.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_07",
+          "chapter_title": "Unit-07: People Who Stand Out",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_07.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_08",
+          "chapter_title": "Unit-08: World Heritage",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_08.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_09",
+          "chapter_title": "Unit-09: Unconventional Jobs",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_09.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_10",
+          "chapter_title": "Unit-10: Dreams",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_10.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_11",
+          "chapter_title": "Unit-11: Reading from English Literature",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_11.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_12",
+          "chapter_title": "Unit-12: Roots",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_12.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_13",
+          "chapter_title": "Unit-13: Loneliness",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_13.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_14",
+          "chapter_title": "Unit-14: Renewable Energy",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_14.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_15",
+          "chapter_title": "Unit-15: Media and Modes of E-com",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_15.pdf"
+        },
+        {
+          "chapter_id": "eng1st_eft_16",
+          "chapter_title": "Unit-16: Graffiti",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng1st/eng1st_eft_16.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "eng2nd",
+      "subject_name_bn": "ইংরেজি ২য় পত্র",
+      "subject_name_en": "English 2nd Paper",
+      "chapters_board_book": [
+        {
+          "chapter_id": "eng2nd_tb_01",
+          "chapter_title": "Board Book: English Grammar and Composition",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_tb.pdf"
+        }
+      ],
+      "chapters_guide": [
+        {
+          "chapter_id": "eng2nd_guide_01",
+          "chapter_title": "Model Tests",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_01.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_02",
+          "chapter_title": "Ques-01 Gap Filling with Clues",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_02.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_03",
+          "chapter_title": "Ques-02 Substitution Table",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_03.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_04",
+          "chapter_title": "Ques-03 Right Form of Verbs",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_04.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_05",
+          "chapter_title": "Ques-04 Changing Sentences",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_05.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_06",
+          "chapter_title": "Ques-05 Tag Questions",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_06.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_07",
+          "chapter_title": "Ques-06 Use of Suffixes and Prefixes",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_07.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_08",
+          "chapter_title": "Ques-07 Gap Filling with Preposition",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_08.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_09",
+          "chapter_title": "Ques-08 Connectors & Linking Words",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_09.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_10",
+          "chapter_title": "Ques-09 Punctuation & Capitalization",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_10.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_11",
+          "chapter_title": "Ques-10 Writing Paragraph",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_11.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_guide_12",
+          "chapter_title": "Ques-11 & 12 Writing E-mails, Letters & Application",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_guide_12.pdf"
+        }
+      ],
+      "chapters_note": [
+        {
+          "chapter_id": "eng2nd_note_01",
+          "chapter_title": "01. The Sentence",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_01.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_02",
+          "chapter_title": "02. Parts of Speech",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_02.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_03",
+          "chapter_title": "03. The Noun",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_03.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_04",
+          "chapter_title": "04. The Pronoun",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_04.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_05",
+          "chapter_title": "05. The Adjective",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_05.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_06",
+          "chapter_title": "06. The Verb",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_06.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_07",
+          "chapter_title": "07. The Tense",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_07.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_08",
+          "chapter_title": "08. The Voice",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_08.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_09",
+          "chapter_title": "09. The Adverb",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_09.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_10",
+          "chapter_title": "10. The Preposition",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_10.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_11",
+          "chapter_title": "11. The Conjunction",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_11.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_12",
+          "chapter_title": "12. Phrases and Clauses",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_12.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_13",
+          "chapter_title": "13. The Conditionals",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_13.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_14",
+          "chapter_title": "14. Changing Sentences",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_14.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_15",
+          "chapter_title": "15. Right Forms of Verbs",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_15.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_16",
+          "chapter_title": "16. Direct and Indirect Speeches & Narration",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_16.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_17",
+          "chapter_title": "17. Punctuation and Capitalization",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_17.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_18",
+          "chapter_title": "18. Subject-Verb Agreement",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_18.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_19",
+          "chapter_title": "19. Uses of Suffix and Prefix",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_19.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_20",
+          "chapter_title": "20. Idioms and Phrases",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_20.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_21",
+          "chapter_title": "21. Completing Sentences",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_21.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_22",
+          "chapter_title": "22. Tag Questions",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_22.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_23",
+          "chapter_title": "23. Gap Filling with Clues",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_23.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_24",
+          "chapter_title": "24. Answering Questions from Poems",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_24.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_25",
+          "chapter_title": "25. Answering Questions from Stories",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_25.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_26",
+          "chapter_title": "26. Completing a Story",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_26.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_27",
+          "chapter_title": "27. Writing Dialogue",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_27.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_28",
+          "chapter_title": "28. Paragraph Writing",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_28.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_29",
+          "chapter_title": "29. Writing E-mail",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_29.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_30",
+          "chapter_title": "30. Writing Informal Letter",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_30.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_31",
+          "chapter_title": "31. Writing Formal Letter",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_31.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_32",
+          "chapter_title": "32. Composition Writing",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_32.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_33",
+          "chapter_title": "33. Graphs & Charts",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_33.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_34",
+          "chapter_title": "34. Curriculum Vitae with Cover Letter",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_34.pdf"
+        },
+        {
+          "chapter_id": "eng2nd_note_35",
+          "chapter_title": "Model Questions",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/eng2nd/eng2nd_note_35.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "finance",
+      "subject_name_bn": "ফিন্যান্স ও ব্যাংকিং",
+      "subject_name_en": "Finance and Banking",
+      "chapters_board_book": [
+        {
+          "chapter_id": "finance_tb_01",
+          "chapter_title": "বোর্ড বই: ফিন্যান্স ও ব্যাংকিং",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "finance_ch_01",
+          "chapter_title": "১ম অধ্যায়: অর্থায়ন ও ব্যবসায় অর্থায়ন (Finance and Business Finance)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_01.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_02",
+          "chapter_title": "২য় অধ্যায়: অর্থায়নের উৎস (Sources of Finance)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_02.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_03",
+          "chapter_title": "৩য় অধ্যায়: শেয়ার, বন্ড ও ডিবেঞ্চার (Share, Bond and Debenture)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_03.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: অর্থের সময়মূল্য (Time Value of Money)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_04.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_05",
+          "chapter_title": "৫ম অধ্যায়: ঝুঁকি ও অনিশ্চয়তা (Risk and Uncertainty)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_05.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: মূলধনি আয়-ব্যয় প্রাক্কলন (Capital Budgeting)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_06.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_07",
+          "chapter_title": "৭ম অধ্যায়: মূলধন ব্যয় (Cost of Capital)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_07.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_08",
+          "chapter_title": "৮ম অধ্যায়: মুদ্রা, ব্যাংক ও ব্যাংকিং (Currency, Bank and Banking)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_08.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_09",
+          "chapter_title": "৯ম অধ্যায়: ব্যাংকিং ব্যবসায় ও তার ধরন (Banking Business and Types)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_09.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_10",
+          "chapter_title": "১০ম অধ্যায়: বাণিজ্যিক ব্যাংক (Commercial Banks)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_10.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_11",
+          "chapter_title": "১১শ অধ্যায়: ব্যাংকের আমানত (Bank Deposit)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_11.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_12",
+          "chapter_title": "১২শ অধ্যায়: ব্যাংক ও গ্রাহক (Bank and Client)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_12.pdf"
+        },
+        {
+          "chapter_id": "finance_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: কেন্দ্রীয় ব্যাংক (Central Bank)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_ch_13.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "finance_mt_01",
+          "chapter_title": "মডেল টেস্ট: ফিন্যান্স ও ব্যাংকিং (Finance & Banking)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/finance/finance_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "gen_science",
+      "subject_name_bn": "বিজ্ঞান",
+      "subject_name_en": "General Science",
+      "chapters_board_book": [
+        {
+          "chapter_id": "gen_science_tb_01",
+          "chapter_title": "বোর্ড বই: বিজ্ঞান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "gen_science_ch_01",
+          "chapter_title": "১ম অধ্যায়: উন্নততর জীবনধারা (Healthy Life, Better Living)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_01.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_02",
+          "chapter_title": "২য় অধ্যায়: জীবনের জন্য পানি (Water for Life)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_02.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_03",
+          "chapter_title": "৩য় অধ্যায়: হৃদ্যন্ত্রের যত কথা এবং অন্যান্য (All about Heart and others)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_03.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: নবজীবনের সূচনা (Starting a New Life)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_04.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_05",
+          "chapter_title": "৫ম অধ্যায়: দেখতে হলে আলো চাই (Light for Sight)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_05.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: পলিমার (Polymer)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_06.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_07",
+          "chapter_title": "৭ম অধ্যায়: অম্ল, ক্ষারক ও লবণের ব্যবহার (Use of Acid, Base and Salt)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_07.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_08",
+          "chapter_title": "৮ম অধ্যায়: আমাদের সম্পদ (Our Resources)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_08.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_09",
+          "chapter_title": "৯ম অধ্যায়: দুর্যোগের সাথে বসবাস (Living with Disaster)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_09.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_10",
+          "chapter_title": "১০ম অধ্যায়: এসো বলকে জানি (Let Us Know Force)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_10.pdf"
+        },
+        {
+          "chapter_id": "gen_science_ch_11",
+          "chapter_title": "১১শ অধ্যায়: প্রাত্যহিক জীবনে তড়িৎ (Electricity in Daily Life)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_ch_11.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "gen_science_mt_01",
+          "chapter_title": "মডেল টেস্ট: বিজ্ঞান (Science)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/gen_science/gen_science_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "geography",
+      "subject_name_bn": "ভূগোল ও পরিবেশ",
+      "subject_name_en": "Geography and Environment",
+      "chapters_board_book": [
+        {
+          "chapter_id": "geography_tb_01",
+          "chapter_title": "বোর্ড বই: ভূগোল ও পরিবেশ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "geography_ch_01",
+          "chapter_title": "১ম অধ্যায়: ভূগোল ও পরিবেশ (Geography and Environment)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_01.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_02",
+          "chapter_title": "২য় অধ্যায়: মহাবিশ্ব ও আমাদের পৃথিবী (The Universe and Our Earth)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_02.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_03",
+          "chapter_title": "৩য় অধ্যায়: মানচিত্র পঠন ও ব্যবহার (Map Reading and Its Uses)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_03.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: পৃথিবীর অভ্যন্তরীণ ও বাহ্যিক গঠন (Internal and External Structure of the Earth)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_04.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_05",
+          "chapter_title": "৫ম অধ্যায়: বায়ুমণ্ডল (Atmosphere)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_05.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: বারিমন্ডল (Hydrosphere)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_06.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_07",
+          "chapter_title": "৭ম অধ্যায়: জনসংখ্যা (Population)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_07.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_08",
+          "chapter_title": "৮ম অধ্যায়: মানববসতি (Human Settlements)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_08.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_09",
+          "chapter_title": "৯ম অধ্যায়: সম্পদ ও অর্থনৈতিক কার্যাবলি (Resources and Economic Activities)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_09.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_10",
+          "chapter_title": "১০ম অধ্যায়: বাংলাদেশের ভৌগোলিক বিবরণ (Geographical Description of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_10.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_11",
+          "chapter_title": "১১শ অধ্যায়: বাংলাদেশের সম্পদ ও শিল্প (Resources and Industries of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_11.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_12",
+          "chapter_title": "১২শ অধ্যায়: বাংলাদেশের যোগাযোগ ব্যবস্থা ও বাণিজ্য (Transport System and Trade of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_12.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: বাংলাদেশের উন্নয়ন কর্মকান্ড ও পরিবেশের ভারসাম্য (Development Activities of Bangladesh and Environmental Balance)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_13.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_14",
+          "chapter_title": "১৪শ অধ্যায়: বাংলাদেশের প্রাকৃতিক দুর্যোগ (Natural Disaster of Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_14.pdf"
+        },
+        {
+          "chapter_id": "geography_ch_15",
+          "chapter_title": "১৫শ অধ্যায়: টেকসই উন্নয়ন-অভীষ্ট (এসডিজি) (Sustainable Development Goals)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_ch_15.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "geography_mt_01",
+          "chapter_title": "মডেল টেস্ট: ভূগোল ও পরিবেশ (Geography and Environment)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/geography/geography_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "higher_math",
+      "subject_name_bn": "উচ্চতর গণিত",
+      "subject_name_en": "Higher Mathematics",
+      "chapters_board_book": [
+        {
+          "chapter_id": "higher_math_tb_01",
+          "chapter_title": "বোর্ড বই: উচ্চতর গণিত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "higher_math_ch_01",
+          "chapter_title": "অধ্যায় ০১: সেট ও ফাংশন (Set and Function)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_01.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_02",
+          "chapter_title": "অধ্যায় ০২: বীজগাণিতিক রাশ (Algebraic Expression)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_02.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_03",
+          "chapter_title": "অধ্যায় ০৩: জ্যামিতি (Geometry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_03.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_04",
+          "chapter_title": "অধ্যায় ০৪: জ্যামিতিক অঙ্কন (Geometric Constructions)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_04.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_05",
+          "chapter_title": "অধ্যায় ০৫: সমীকরণ (Equation)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_05.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_06",
+          "chapter_title": "অধ্যায় ০৬: অসমতা (Inequality)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_06.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_07",
+          "chapter_title": "অধ্যায় ০৭: অসীম ধারা (Infinite Series)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_07.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_08",
+          "chapter_title": "অধ্যায় ০৮: ত্রিকোণমিতি (Trigonometry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_08.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_09",
+          "chapter_title": "অধ্যায় ০৯: সূচকীয় ও লগারিদমীয় ফাংশন (Exponential and Logarithmic Function)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_09.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_10",
+          "chapter_title": "অধ্যায় ১০: দ্বিপদী বিস্তৃতি (Binomial Expansion)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_10.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_11",
+          "chapter_title": "অধ্যায় ১১: স্থানাঙ্ক জ্যামিতি (Coordinate Geometry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_11.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_12",
+          "chapter_title": "অধ্যায় ১২: সমতলীয় ভেক্টর (Planar Vector)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_12.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_13",
+          "chapter_title": "অধ্যায় ১৩: ঘন জ্যামিতি (Solid Geometry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_13.pdf"
+        },
+        {
+          "chapter_id": "higher_math_ch_14",
+          "chapter_title": "অধ্যায় ১৪: সম্ভাবনা (Probability)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_ch_14.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "higher_math_practical_01",
+          "chapter_title": "উচ্চতর গণিত: ব্যবহারিক (Higher Math - Practical)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_practical_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "higher_math_mt_01",
+          "chapter_title": "উচ্চতর গণিত: মডেল টেস্ট (Higher Math - Model Tests)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/higher_math/higher_math_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "hindu",
+      "subject_name_bn": "হিন্দুধর্ম ও নৈতিক শিক্ষা",
+      "subject_name_en": "Hindu Religion",
+      "chapters_board_book": [
+        {
+          "chapter_id": "hindu_tb_01",
+          "chapter_title": "বোর্ড বই: হিন্দুধর্ম ও নৈতিক শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "hindu_ch_01",
+          "chapter_title": "অধ্যায়-১.১ স্রষ্টার স্বরূপ ও উপাসনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_01.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_02",
+          "chapter_title": "অধ্যায়-১.২ স্রষ্টা, সৃষ্টি ও সেবা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_02.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_03",
+          "chapter_title": "অধ্যায়-২.১ হিন্দুধর্মের বিশ্বাস",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_03.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_04",
+          "chapter_title": "অধ্যায়-২.২ হিন্দুধর্মের উৎপত্তি ও ক্রমবিকাশ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_04.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_05",
+          "chapter_title": "অধ্যায়-০৩ ধর্মীয় আচার-অনুষ্ঠান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_05.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_06",
+          "chapter_title": "অধ্যায়-০৪ হিন্দুধর্মে সংস্কার",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_06.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_07",
+          "chapter_title": "অধ্যায়-০৫ দেব-দেবী ও পূজা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_07.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_08",
+          "chapter_title": "অধ্যায়-০৬ যোগসাধনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_08.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_09",
+          "chapter_title": "অধ্যায়-০৭ ধর্মগ্রন্থে নৈতিক শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_09.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_10",
+          "chapter_title": "অধ্যায়-০৮ ধর্মীয় উপাখ্যান ও নৈতিক শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_10.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_11",
+          "chapter_title": "অধ্যায়-০৯ ধর্মপথ ও আদর্শ জীবন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_11.pdf"
+        },
+        {
+          "chapter_id": "hindu_ch_12",
+          "chapter_title": "অধ্যায়-১০ অবতার ও আদর্শ জীবনচরিত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_ch_12.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "hindu_mt_01",
+          "chapter_title": "স্পেশাল মডেল টেস্ট ও উত্তরমালা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/hindu/hindu_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "history",
+      "subject_name_bn": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+      "subject_name_en": "History of Bangladesh and World Civilization",
+      "chapters_board_book": [
+        {
+          "chapter_id": "history_tb_01",
+          "chapter_title": "বোর্ড বই: বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "history_ch_01",
+          "chapter_title": "১ম অধ্যায়: ইতিহাস পরিচিতি (Introduction to History)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_01.pdf"
+        },
+        {
+          "chapter_id": "history_ch_02",
+          "chapter_title": "২য় অধ্যায়: বিশ্বসভ্যতা (World Civilization)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_02.pdf"
+        },
+        {
+          "chapter_id": "history_ch_03",
+          "chapter_title": "৩য় অধ্যায়: প্রাচীন বাংলার জনপদ (Janapadas of Ancient Bengal)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_03.pdf"
+        },
+        {
+          "chapter_id": "history_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: প্রাচীন বাংলার রাজনৈতিক ইতিহাস (খ্রিষ্টপূর্বাব্দ ৩২৬-১২০৪ খ্রিষ্টাব্দ)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_04.pdf"
+        },
+        {
+          "chapter_id": "history_ch_05",
+          "chapter_title": "৫ম অধ্যায়: প্রাচীন বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_05.pdf"
+        },
+        {
+          "chapter_id": "history_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: মধ্যযুগের বাংলার রাজনৈতিক ইতিহাস (১২০৪-১৭৫৭ খ্রিষ্টাব্দ)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_06.pdf"
+        },
+        {
+          "chapter_id": "history_ch_07",
+          "chapter_title": "৭ম অধ্যায়: মধ্যযুগের বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_07.pdf"
+        },
+        {
+          "chapter_id": "history_ch_08",
+          "chapter_title": "৮ম অধ্যায়: বাংলায় ইংরেজ শাসনের সূচনাপর্ব",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_08.pdf"
+        },
+        {
+          "chapter_id": "history_ch_09",
+          "chapter_title": "৯ম অধ্যায়: প্রতিরোধ, নবজাগরণ ও সংস্কার আন্দোলন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_09.pdf"
+        },
+        {
+          "chapter_id": "history_ch_10",
+          "chapter_title": "১০ম অধ্যায়: বাংলার স্বাধিকার আন্দোলন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_10.pdf"
+        },
+        {
+          "chapter_id": "history_ch_11",
+          "chapter_title": "১১শ অধ্যায়: ভাষা আন্দোলন ও পরবর্তী ঘটনা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_11.pdf"
+        },
+        {
+          "chapter_id": "history_ch_12",
+          "chapter_title": "১২শ অধ্যায়: সামরিক শাসন ও স্বাধিকার আন্দোলন (১৯৫৮-১৯৬৯)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_12.pdf"
+        },
+        {
+          "chapter_id": "history_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: সত্তরের নির্বাচন এবং মুক্তিযুদ্ধ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_ch_13.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "history_mt_01",
+          "chapter_title": "মডেল টেস্ট: বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/history/history_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "home",
+      "subject_name_bn": "গার্হস্থ্য বিজ্ঞান",
+      "subject_name_en": "Home Science",
+      "chapters_board_book": [
+        {
+          "chapter_id": "home_tb_01",
+          "chapter_title": "বোর্ড বই: গার্হস্থ্য বিজ্ঞান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "home_ch_01",
+          "chapter_title": "১ম অধ্যায়: গৃহ ব্যবস্থাপনা (Home Management)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_01.pdf"
+        },
+        {
+          "chapter_id": "home_ch_02",
+          "chapter_title": "২য় অধ্যায়: গৃহ ব্যবস্থাপক (Home Manager)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_02.pdf"
+        },
+        {
+          "chapter_id": "home_ch_03",
+          "chapter_title": "৩য় অধ্যায়: গৃহসম্পদ (Home Resource)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_03.pdf"
+        },
+        {
+          "chapter_id": "home_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: গৃহসম্পদের ব্যবস্থাপনা (Home Resource Management)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_04.pdf"
+        },
+        {
+          "chapter_id": "home_ch_05",
+          "chapter_title": "৫ম অধ্যায়: গৃহের অভ্যন্তরীণ সজ্জা (Interior Decoration of Home)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_05.pdf"
+        },
+        {
+          "chapter_id": "home_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: শিশুর বর্ধন ও বিকাশ (Growth and Development of Child)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_06.pdf"
+        },
+        {
+          "chapter_id": "home_ch_07",
+          "chapter_title": "৭ম অধ্যায়: শিশুর বিকাশ ও পারিবারিক পরিবেশ (Child Development & Family Environment)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_07.pdf"
+        },
+        {
+          "chapter_id": "home_ch_08",
+          "chapter_title": "৮ম অধ্যায়: কৈশোরের মনোসামাজিক সমস্যা-প্রতিকার ও প্রতিরোধ (Psycho-Social Problems of Adolescence- Remedies and Prevention)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_08.pdf"
+        },
+        {
+          "chapter_id": "home_ch_09",
+          "chapter_title": "৯ম অধ্যায়: প্রতিবন্ধী শিশু (Retarded Child)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_09.pdf"
+        },
+        {
+          "chapter_id": "home_ch_10",
+          "chapter_title": "১০ম অধ্যায়: খাদ্যের কাজ ও উপাদান (Functions of Food and Nutrients)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_10.pdf"
+        },
+        {
+          "chapter_id": "home_ch_11",
+          "chapter_title": "১১শ অধ্যায়: খাদ্যের পরিপাক ও খাদ্য পরিকল্পনা (Digestion of Foods and Planning of Meals)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_11.pdf"
+        },
+        {
+          "chapter_id": "home_ch_12",
+          "chapter_title": "১২শ অধ্যায়: নিয়মতান্ত্রিক জীবনযাপন ও খাদ্য ব্যবস্থাপনা (Disciplined Lifestyle and Meal Planning)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_12.pdf"
+        },
+        {
+          "chapter_id": "home_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: খাদ্য প্রস্তুত ও পরিবেশন (Preparing and Serving of Food)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_13.pdf"
+        },
+        {
+          "chapter_id": "home_ch_14",
+          "chapter_title": "১৪শ অধ্যায়: বয়ন তন্তু (Textile Fibres)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_14.pdf"
+        },
+        {
+          "chapter_id": "home_ch_15",
+          "chapter_title": "১৫শ অধ্যায়: পোশাকের শিল্প উপাদান ও শিল্পনীতি (Art Elements and Art Principles of Textile)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_15.pdf"
+        },
+        {
+          "chapter_id": "home_ch_16",
+          "chapter_title": "১৬শ অধ্যায়: বস্ত্র ছাপা ও রংকরণ (Printing and Colouring in Clothing)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_16.pdf"
+        },
+        {
+          "chapter_id": "home_ch_17",
+          "chapter_title": "১৭শ অধ্যায়: ড্রাফটিং (Drafting)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_17.pdf"
+        },
+        {
+          "chapter_id": "home_ch_18",
+          "chapter_title": "১৮শ অধ্যায়: পোশাকের যত্ন ও পারিপাট্য (Clothing Care & Tidiness in Clothing)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_ch_18.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "home_practical_01",
+          "chapter_title": "ব্যবহারিক অংশ: মৌখিক অভীক্ষা, পরীক্ষণ প্রশ্ন ও উত্তর (Home Science Practical)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_practical_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "home_mt_01",
+          "chapter_title": "মডেল টেস্ট: গার্হস্থ্যবিজ্ঞান (Home Science)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/home/home_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "ict",
+      "subject_name_bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "subject_name_en": "ICT",
+      "chapters_board_book": [
+        {
+          "chapter_id": "ict_tb_01",
+          "chapter_title": "বোর্ড বই: তথ্য ও যোগাযোগ প্রযুক্তি",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "ict_ch_01",
+          "chapter_title": "১ম অধ্যায়: তথ্য ও যোগাযোগ প্রযুক্তি ও আমাদের বাংলাদেশ (Information and Communication Technology and Our Bangladesh)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_01.pdf"
+        },
+        {
+          "chapter_id": "ict_ch_02",
+          "chapter_title": "২য় অধ্যায়: কম্পিউটার রক্ষণাবেক্ষণ ও সাইবার নিরাপত্তা (Computer Maintenance and Cyber Security)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_02.pdf"
+        },
+        {
+          "chapter_id": "ict_ch_03",
+          "chapter_title": "৩য় অধ্যায়: ইন্টারনেট ও ওয়েব পরিচিতি (Internet and Introduction of Web)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_03.pdf"
+        },
+        {
+          "chapter_id": "ict_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: আমার লেখালেখি ও হিসাব (My Writings and Accounts)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_04.pdf"
+        },
+        {
+          "chapter_id": "ict_ch_05",
+          "chapter_title": "৫ম অধ্যায়: মাল্টিমিডিয়া ও গ্রাফিক্স (Multimedia and Graphics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_05.pdf"
+        },
+        {
+          "chapter_id": "ict_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: প্রোগ্রামিংয়ের মাধ্যমে সমস্যার সমাধান (Problem Solving through Programming)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_ch_06.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "ict_practical_01",
+          "chapter_title": "ব্যবহারিক অংশ-১: তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_practical_01.pdf"
+        },
+        {
+          "chapter_id": "ict_practical_02",
+          "chapter_title": "ব্যবহারিক অংশ-২: তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_practical_02.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "ict_mt_01",
+          "chapter_title": "মডেল টেস্ট: তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/ict/ict_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "islam",
+      "subject_name_bn": "ইসলাম ও নৈতিক শিক্ষা",
+      "subject_name_en": "Islam and Moral Education",
+      "chapters_board_book": [
+        {
+          "chapter_id": "islam_tb_01",
+          "chapter_title": "বোর্ড বই: ইসলাম ও নৈতিক শিক্ষা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "islam_ch_01",
+          "chapter_title": "অধ্যায়-০১ আকাইদ ও নৈতিক জীবন",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_ch_01.pdf"
+        },
+        {
+          "chapter_id": "islam_ch_02",
+          "chapter_title": "অধ্যায়-০২ শরিয়তের উৎস",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_ch_02.pdf"
+        },
+        {
+          "chapter_id": "islam_ch_03",
+          "chapter_title": "অধ্যায়-০৩ ইবাদত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_ch_03.pdf"
+        },
+        {
+          "chapter_id": "islam_ch_04",
+          "chapter_title": "অধ্যায়-০৪ আখলাক",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_ch_04.pdf"
+        },
+        {
+          "chapter_id": "islam_ch_05",
+          "chapter_title": "অধ্যায়-০৫ আদর্শ জীবনচরিত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_ch_05.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "islam_mt_01",
+          "chapter_title": "স্পেশাল মডেল টেস্ট ও উত্তরমালা",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/islam/islam_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "math",
+      "subject_name_bn": "গণিত",
+      "subject_name_en": "Mathematics",
+      "chapters_board_book": [
+        {
+          "chapter_id": "math_tb_01",
+          "chapter_title": "বোর্ড বই: গণিত",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "math_ch_01",
+          "chapter_title": "১ম অধ্যায়: বাস্তব সংখ্যা (Real Numbers)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_01.pdf"
+        },
+        {
+          "chapter_id": "math_ch_02",
+          "chapter_title": "২য় অধ্যায়: সেট ও ফাংশন (Set and Function)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_02.pdf"
+        },
+        {
+          "chapter_id": "math_ch_03",
+          "chapter_title": "৩য় অধ্যায়: বীজগাণিতিক রাশি (Algebra Expressions)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_03.pdf"
+        },
+        {
+          "chapter_id": "math_ch_04",
+          "chapter_title": "৪র্থ অধ্যায়: সূচক ও লগারিদম (Exponents and Logarithms)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_04.pdf"
+        },
+        {
+          "chapter_id": "math_ch_05",
+          "chapter_title": "৫ম অধ্যায়: এক চলকবিশিষ্ট সমীকরণ (Equation in One Variable)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_05.pdf"
+        },
+        {
+          "chapter_id": "math_ch_06",
+          "chapter_title": "৬ষ্ঠ অধ্যায়: রেখা, কোণ ও ত্রিভুজ (Lines, Angles and Triangles)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_06.pdf"
+        },
+        {
+          "chapter_id": "math_ch_07",
+          "chapter_title": "৭ম অধ্যায়: ব্যবহারিক জ্যামিতি (Practical Geometry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_07.pdf"
+        },
+        {
+          "chapter_id": "math_ch_08",
+          "chapter_title": "৮ম অধ্যায়: বৃত্ত (Circle)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_08.pdf"
+        },
+        {
+          "chapter_id": "math_ch_09",
+          "chapter_title": "৯ম অধ্যায়: ত্রিকোণমিতিক অনুপাত (Trigonometric Ratio)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_09.pdf"
+        },
+        {
+          "chapter_id": "math_ch_10",
+          "chapter_title": "১০ম অধ্যায়: দূরত্ব ও উচ্চতা (Distance and Elevation)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_10.pdf"
+        },
+        {
+          "chapter_id": "math_ch_11",
+          "chapter_title": "১১শ অধ্যায়: বীজগাণিতিক অনুপাত ও সমানুপাত (Algebraic Ratio and Proportion)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_11.pdf"
+        },
+        {
+          "chapter_id": "math_ch_12",
+          "chapter_title": "১২শ অধ্যায়: দুই চলকবিশিষ্ট সরল সহসমীকরণ (Simple Simultaneous Equations in Two Variables)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_12.pdf"
+        },
+        {
+          "chapter_id": "math_ch_13",
+          "chapter_title": "১৩শ অধ্যায়: সসীম ধারা (Finite Series)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_13.pdf"
+        },
+        {
+          "chapter_id": "math_ch_14",
+          "chapter_title": "১৪শ অধ্যায়: অনুপাত, সদৃশতা ও প্রতিসমতা (Ratio, Similarity and Symmetry)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_14.pdf"
+        },
+        {
+          "chapter_id": "math_ch_15",
+          "chapter_title": "১৫শ অধ্যায়: ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য (Area Related Theorems and Construction)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_15.pdf"
+        },
+        {
+          "chapter_id": "math_ch_16",
+          "chapter_title": "১৬শ অধ্যায়: পরিমিতি (Mensuration)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_16.pdf"
+        },
+        {
+          "chapter_id": "math_ch_17",
+          "chapter_title": "১৭শ অধ্যায়: পরিসংখ্যান (Statistics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_ch_17.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "math_mt_01",
+          "chapter_title": "মডেল টেস্ট: এসএসসি সাধারণ গণিত (SSC General Math)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/math/math_mt_01.pdf"
+        }
+      ]
+    },
+    {
+      "subject_id": "physics",
+      "subject_name_bn": "পদার্থবিজ্ঞান",
+      "subject_name_en": "Physics",
+      "chapters_board_book": [
+        {
+          "chapter_id": "physics_tb_01",
+          "chapter_title": "বোর্ড বই: পদার্থবিজ্ঞান",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_tb.pdf"
+        }
+      ],
+      "chapters": [
+        {
+          "chapter_id": "physics_ch_01",
+          "chapter_title": "অধ্যায় ১: ভৌত রাশি এবং পরিমাপ (Physical Quantities and Their Measurements)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_01.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_02",
+          "chapter_title": "অধ্যায় ২: গতি (Motion)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_02.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_03",
+          "chapter_title": "অধ্যায় ৩: বল (Force)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_03.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_04",
+          "chapter_title": "অধ্যায় ৪: কাজ, ক্ষমতা ও শক্তি (Work, Power and Energy)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_04.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_05",
+          "chapter_title": "অধ্যায় ৫: পদার্থের অবস্থা ও চাপ (State of Matter and Pressure)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_05.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_06",
+          "chapter_title": "অধ্যায় ৬: বস্তুর ওপর তাপের প্রভাব (Effect of Heat on Matter)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_06.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_07",
+          "chapter_title": "অধ্যায় ৭: তরঙ্গ ও শব্দ (Waves and Sound)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_07.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_08",
+          "chapter_title": "অধ্যায় ৮: আলোর প্রতিফলন (Reflection of Light)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_08.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_09",
+          "chapter_title": "অধ্যায় ৯: আলোর প্রতিসরণ (Refraction of light)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_09.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_10",
+          "chapter_title": "অধ্যায় ১০: স্থির বিদ্যুৎ (Static Electricity)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_10.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_11",
+          "chapter_title": "অধ্যায় ১১: চল বিদ্যুৎ (Current Electricity)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_11.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_12",
+          "chapter_title": "অধ্যায় ১২: বিদ্যুতের চৌম্বক ক্রিয়া (Magnetic Effects of Current)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_12.pdf"
+        },
+        {
+          "chapter_id": "physics_ch_13",
+          "chapter_title": "অধ্যায় ১৩: তেজস্ক্রিয়তা ও ইলেকট্রনিকস (Radioactivity and Electronics)",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_ch_13.pdf"
+        }
+      ],
+      "chapters_practical": [
+        {
+          "chapter_id": "physics_practical_01",
+          "chapter_title": "পদার্থবিজ্ঞান: ব্যবহারিক অংশ",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_practical_01.pdf"
+        }
+      ],
+      "chapters_model_test": [
+        {
+          "chapter_id": "physics_mt_01",
+          "chapter_title": "পদার্থবিজ্ঞান: মডেল টেস্ট",
+          "pdf_url": "https://github.com/appbd/SSCBooks/releases/download/physics/physics_mt_01.pdf"
+        }
+      ]
+    }
+  ]
+}
